@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINAL // CORE_OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Interactive Dashboard Container -->
+    <div class="dashboard-container">
+        
+        <!-- Left Sidebar: Terminal Control Tower -->
+        <aside class="sidebar">
+            <div class="brand-zone">
+                <div class="pulse-indicator"></div>
+                <h2>CORE_OS // v1.0</h2>
+            </div>
+            
+            <nav class="system-menu">
+                <button class="menu-btn active" onclick="switchTab('overview')">System Status</button>
+                <button class="menu-btn" onclick="switchTab('modules')">Data Modules</button>
+                <button class="menu-btn" onclick="switchTab('terminal')">Live Console</button>
+            </nav>
+
+            <div class="system-logs" id="logBox">
+                <p class="log-entry">> System initialized...</p>
+                <p class="log-entry">> Security protocols: ONLINE.</p>
+            </div>
+        </aside>
+
+        <!-- Right Main Panel: Dynamic Workspace -->
+        <main class="workspace">
+            
+            <!-- Dynamic Tab 1: System Status -->
+            <section id="overview-tab" class="tab-content active-tab">
+                <header class="tab-header">
+                    <h1>Welcome, Operator</h1>
+                    <p>Select an operation track below to verify mainframe connectivity.</p>
+                </header>
+
+                <div class="metrics-grid">
+                    <div class="metric-card" onclick="triggerMetricFlash(this)">
+                        <span class="metric-label">NETWORK INTEGRITY</span>
+                        <span class="metric-value">98.4%</span>
+                    </div>
+                    <div class="metric-card" onclick="triggerMetricFlash(this)">
+                        <span class="metric-label">NODE LATENCY</span>
+                        <span class="metric-value">14ms</span>
+                    </div>
+                </div>
+
+                <div class="interactive-terminal-box">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <p class="terminal-title">bash_terminal.sh</p>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="text-green">> run_diagnostic_check</p>
+                        <p class="text-fade">Analyzing environment nodes...</p>
+                        <p class="text-fade">Optimizing system layout structures...</p>
+                        <p class="text-beige">> Status: EXCELLENT. Ready for code injection.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dynamic Tab 2: Data Modules -->
+            <section id="modules-tab" class="tab-content">
+                <header class="tab-header">
+                    <h1>Available Core Tracks</h1>
+                    <p>Interact with the nodes below to secure your encryption channel.</p>
+                </header>
+
+                <div class="module-grid">
+                    <div class="module-card" onclick="activateModule(this, 'UI/UX Interface Matrix')">
+                        <div class="node-dot"></div>
+                        <h3>UI/UX Interface Matrix</h3>
+                        <p>Design modern front-end panels with custom theme setups.</p>
+                    </div>
+                    <div class="module-card" onclick="activateModule(this, 'Algorithm Core Solver')">
+                        <div class="node-dot"></div>
+                        <h3>Algorithm Core Solver</h3>
+                        <p>Construct sleek, ultra-fast structural loops and basic puzzles.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dynamic Tab 3: Live Console -->
+            <section id="terminal-tab" class="tab-content">
+                <header class="tab-header">
+                    <h1>Mainframe Injection Console</h1>
+                    <p>Click the execute button below to simulate compiling live code.</p>
+                </header>
+
+                <div class="interactive-terminal-box console-box">
+                    <div class="terminal-body" id="consoleBody">
+                        <p class="text-fade">// Press the primary command system button below to compile...</p>
+                    </div>
+                </div>
+
+                <div class="action-bar">
+                    <button class="prime-btn" onclick="simulateCompilation()">EXECUTE COMPILER RUN</button>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
